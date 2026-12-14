@@ -98,6 +98,11 @@ View the server listing on [Glama MCP Servers](https://glama.ai/mcp/servers/rhin
 - **Browser SRT/VTT Cleaner (Zero CLI Needed):** https://shortscutai.com/calculators/srt-subtitle-cleaner
 - **Podcast Clipping Comparison (GPT-6.3 Astra vs Vizard.ai & OpusClip):** https://shortscutai.com/compare/gpt-6-3-astra-vs-opusclip-vizard
 
+## Custom Pipelines & Support
+
+- Need **20 pre-calibrated 9:16 `.ass` caption presets, 50 high-retention hooks, and 4K safe-zone overlays**? See the [ShortsCutAI Creator Pro Pack](https://shortscutai.com/pro-pack).
+- **Podcast Networks & Agencies:** Need a custom local FFmpeg / MCP / Codex repurposing pipeline? Email `hello@shortscutai.com`.
+
 ## License
 
 [MIT](LICENSE)
