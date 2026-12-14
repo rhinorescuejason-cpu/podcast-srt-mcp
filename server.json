@@ -3,7 +3,7 @@
   "name": "io.github.rhinorescuejason-cpu/podcast-srt-mcp",
   "title": "Podcast & SRT/ASS Post-Production MCP",
   "description": "Local MCP for SRT/VTT cleaning, Shorts hooks, 9:16 ASS captions, chapters & -16 LUFS mastering.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "repository": {
     "url": "https://github.com/rhinorescuejason-cpu/podcast-srt-mcp",
     "source": "github"
@@ -11,8 +11,9 @@
   "websiteUrl": "https://shortscutai.com/calculators/srt-subtitle-cleaner",
   "packages": [
     {
-      "registryType": "oci",
-      "identifier": "ghcr.io/rhinorescuejason-cpu/podcast-srt-mcp:0.1.1",
+      "registryType": "mcpb",
+      "identifier": "https://github.com/rhinorescuejason-cpu/podcast-srt-mcp/releases/download/v0.1.2/podcast-srt-mcp-0.1.2.mcpb",
+      "fileSha256": "0000000000000000000000000000000000000000000000000000000000000000",
       "transport": {
         "type": "stdio"
       }

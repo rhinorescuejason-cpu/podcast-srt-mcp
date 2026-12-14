@@ -1,0 +1,32 @@
+{
+  "manifest_version": "0.2",
+  "name": "podcast-srt-mcp",
+  "display_name": "Podcast & SRT/ASS Post-Production MCP",
+  "version": "0.1.2",
+  "description": "Local MCP for SRT/VTT cleaning, Shorts hooks, 9:16 ASS captions, chapters & -16 LUFS mastering.",
+  "author": {
+    "name": "ShortsCutAI",
+    "url": "https://shortscutai.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhinorescuejason-cpu/podcast-srt-mcp"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/podcast-srt-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/podcast-srt-mcp.mjs", "--mcp"]
+    }
+  },
+  "tools": [
+    { "name": "parse_clean_srt", "description": "Clean SRT/VTT transcripts and strip fillers" },
+    { "name": "find_short_hooks", "description": "Rank 25-60s viral Shorts hooks from subtitles" },
+    { "name": "shift_sync_subtitles", "description": "Fix subtitle sync drift by exact milliseconds" },
+    { "name": "convert_srt_to_ass_safezone", "description": "Export 1080x1920 safe-zone ASS captions" },
+    { "name": "export_youtube_chapters", "description": "Generate 00:00 YouTube chapter timestamps" },
+    { "name": "master_podcast_audio", "description": "Two-pass linear -16/-14 LUFS podcast audio mastering" }
+  ]
+}

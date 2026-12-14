@@ -1,6 +1,6 @@
 {
   "name": "podcast-srt-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Zero-dependency local MCP Server & CLI for podcast & subtitle post-production: clean SRT/VTT transcripts, rank viral Shorts hooks, shift subtitle sync, convert SRT to 9:16 safe-zone ASS captions, export YouTube chapters, and master -16/-14 LUFS podcast audio via FFmpeg.",
   "type": "module",
   "bin": {
