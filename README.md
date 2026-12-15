@@ -1,5 +1,7 @@
 # podcast-srt-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rhinorescuejason-cpu-podcast-srt-mcp-0170b6d2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rhinorescuejason-cpu-podcast-srt-mcp-0170b6d2)
+
 [![CI](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp/actions/workflows/ci.yml)
 [![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/podcast-srt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/podcast-srt-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
