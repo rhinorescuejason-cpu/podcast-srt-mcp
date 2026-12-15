@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#1c1c21"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="320" rx="18" fill="url(#bg3)" stroke="#2e2e36"/>
+  <rect width="880" height="38" rx="18" fill="#232329"/>
+  <rect y="20" width="880" height="18" fill="#232329"/>
+  <circle cx="24" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="19" r="6" fill="#27c93f"/>
+  <text x="440" y="24" text-anchor="middle" fill="#a1a1aa" font-family="-apple-system,SF Pro Text,Inter,sans-serif" font-size="13" font-weight="600">podcast-srt-mcp — 6 Local MCP Tools for Podcast &amp; Subtitle Post-Production (Glama A)</text>
+
+  <rect x="28" y="60" width="260" height="108" rx="12" fill="#222229" stroke="#32323d"/>
+  <text x="44" y="84" fill="#93c5fd" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700">parse_clean_srt</text>
+  <text x="44" y="106" fill="#d4d4d8" font-family="-apple-system,sans-serif" font-size="12">Strips timestamps &amp; um/uh fillers</text>
+  <text x="44" y="126" fill="#a1a1aa" font-family="-apple-system,sans-serif" font-size="11.5">Exact WPM &amp; spoken runtime</text>
+  <text x="44" y="150" fill="#4ade80" font-family="ui-monospace,Menlo,monospace" font-size="11">✓ Clean transcript JSON</text>
+
+  <rect x="310" y="60" width="260" height="108" rx="12" fill="#222229" stroke="#32323d"/>
+  <text x="326" y="84" fill="#93c5fd" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700">find_short_hooks</text>
+  <text x="326" y="106" fill="#d4d4d8" font-family="-apple-system,sans-serif" font-size="12">Ranks viral 25–60s Shorts hooks</text>
+  <text x="326" y="126" fill="#a1a1aa" font-family="-apple-system,sans-serif" font-size="11.5">Non-overlapping clip candidates</text>
+  <text x="326" y="150" fill="#4ade80" font-family="ui-monospace,Menlo,monospace" font-size="11">✓ Scored timestamp ranges</text>
+
+  <rect x="592" y="60" width="260" height="108" rx="12" fill="#222229" stroke="#32323d"/>
+  <text x="608" y="84" fill="#93c5fd" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700">shift_sync_subtitles</text>
+  <text x="608" y="106" fill="#d4d4d8" font-family="-apple-system,sans-serif" font-size="12">Fixes millisecond subtitle drift</text>
+  <text x="608" y="126" fill="#a1a1aa" font-family="-apple-system,sans-serif" font-size="11.5">Non-destructive (-n no-clobber)</text>
+  <text x="608" y="150" fill="#4ade80" font-family="ui-monospace,Menlo,monospace" font-size="11">✓ Synced .srt / .vtt</text>
+
+  <rect x="28" y="186" width="260" height="108" rx="12" fill="#18271e" stroke="#22c55e"/>
+  <text x="44" y="210" fill="#4ade80" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700">convert_srt_to_ass_safezone</text>
+  <text x="44" y="232" fill="#d4d4d8" font-family="-apple-system,sans-serif" font-size="12">1080×1920 MarginV=480, R=190</text>
+  <text x="44" y="252" fill="#a1a1aa" font-family="-apple-system,sans-serif" font-size="11.5">&lt;= 4-word bursts clear of UI</text>
+  <text x="44" y="276" fill="#86efac" font-family="ui-monospace,Menlo,monospace" font-size="11">✓ Safe-zone .ass captions</text>
+
+  <rect x="310" y="186" width="260" height="108" rx="12" fill="#222229" stroke="#32323d"/>
+  <text x="326" y="210" fill="#fde68a" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700">export_youtube_chapters</text>
+  <text x="326" y="232" fill="#d4d4d8" font-family="-apple-system,sans-serif" font-size="12">Auto-spaced 00:00 chapters</text>
+  <text x="326" y="252" fill="#a1a1aa" font-family="-apple-system,sans-serif" font-size="11.5">Ready for YouTube description</text>
+  <text x="326" y="276" fill="#4ade80" font-family="ui-monospace,Menlo,monospace" font-size="11">✓ Clean chapter timestamps</text>
+
+  <rect x="592" y="186" width="260" height="108" rx="12" fill="#222229" stroke="#32323d"/>
+  <text x="608" y="210" fill="#c4b5fd" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700">master_podcast_audio</text>
+  <text x="608" y="232" fill="#d4d4d8" font-family="-apple-system,sans-serif" font-size="12">Two-pass linear FFmpeg loudnorm</text>
+  <text x="608" y="252" fill="#a1a1aa" font-family="-apple-system,sans-serif" font-size="11.5">-16 LUFS (podcast) / -14 (Shorts)</text>
+  <text x="608" y="276" fill="#4ade80" font-family="ui-monospace,Menlo,monospace" font-size="11">✓ Verified before/after LUFS</text>
+</svg>

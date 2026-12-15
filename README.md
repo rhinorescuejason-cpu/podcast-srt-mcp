@@ -1,11 +1,18 @@
 # podcast-srt-mcp
 
 [![CI](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp/actions/workflows/ci.yml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/podcast-srt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/podcast-srt-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![MCP 2024-11-05](https://img.shields.io/badge/MCP-stdio%20JSON--RPC%202.0-purple.svg)](src/mcp-server.mjs)
 
 **Zero-dependency local MCP Server & CLI for podcast and subtitle (`.srt` / `.vtt` / `.ass`) post-production.**
+
+<p align="center">
+  <img src="assets/demo-preview.svg" width="840" alt="podcast-srt-mcp 6 local MCP tools overview" />
+</p>
+
+> Prefer browser utilities? Try our 100% local [SRT Cleaner](https://shortscutai.com/calculators/srt-subtitle-cleaner) and [Viral Captions Style Previewer & Safe-Zone .ASS Exporter](https://shortscutai.com/calculators/viral-captions-style-previewer).
 
 Clean transcripts and strip spoken fillers, rank viral 25–60s Shorts/Reels hooks from long podcast episodes, shift out-of-sync subtitle timestamps, convert `.srt` to **`1080×1920` safe-zone `.ass` captions**, export YouTube chapters, and master podcast audio to **`-16 LUFS`** (stereo podcast) or **`-14 LUFS`** (YouTube Shorts) via local FFmpeg—with **0 npm dependencies** and **0 API keys**.
 
