@@ -1,6 +1,7 @@
 # podcast-srt-mcp
 
 [![CI](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp/actions/workflows/ci.yml)
+[![GitHub stars](https://img.shields.io/github/stars/rhinorescuejason-cpu/podcast-srt-mcp?style=social)](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp/stargazers)
 [![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/podcast-srt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/podcast-srt-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
@@ -109,6 +110,10 @@ View the server listing on [Glama MCP Servers](https://glama.ai/mcp/servers/rhin
 
 - Need **20 pre-calibrated 9:16 `.ass` caption presets, 50 high-retention hooks, and 4K safe-zone overlays**? See the [ShortsCutAI Creator Pro Pack](https://shortscutai.com/pro-pack).
 - **Podcast Networks & Agencies:** Need a custom local FFmpeg / MCP / Codex repurposing pipeline? Email `hello@shortscutai.com`.
+
+## Support
+
+If `podcast-srt-mcp` saved you editing time, please consider giving it a ⭐ on [GitHub](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp) — it helps others discover the project!
 
 ## License
 
